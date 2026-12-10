@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2A5E,50:1565C0,100:2AA81A&height=150&section=header" width="100%" />
 
 <a href="https://www.szvexgrid.com/">
-  <img src="szvex-logo.png" alt="SZVEX GRID — Synchronized Zonal Verification & Energy Execution" width="560" />
+ <img src="../szvex-logo.png" alt="SZVEX GRID — Synchronized Zonal Verification & Energy Execution" width="560" />
 </a>
 
 
